@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570232086159",
+    "project_id": "autorent-48237",
+    "storage_bucket": "autorent-48237.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570232086159:android:f21a8c4c354d95fdf2dafa",
+        "android_client_info": {
+          "package_name": "com.example.auto_rent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUpiQDUljUDsQBdM8n9mQgoPSTtMhe4QA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
